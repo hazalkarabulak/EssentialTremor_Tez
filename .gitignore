@@ -1,0 +1,23 @@
+# Large data files
+*.tar.gz
+*.gz
+*.zip
+*.bed
+*.bim
+*.fam
+*.besd
+*.esi
+*.epi
+*.ma
+
+# Data directories
+data/
+logs/
+slurm/
+ref/
+notebooks/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
